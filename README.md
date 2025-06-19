@@ -19,6 +19,10 @@ The following integrations are presently supported -
 
 An extensive documentation is available <a href="https://github.com/vityabond/hopebilling/wiki" target="_blank">here</a>!
 
+## Laravel Upgrade
+
+This repository now includes a fresh [Laravel](https://laravel.com) **12** application located in the `laravel/` directory. Use this as a starting point for rewriting existing functionality.
+
 ## License
 
 <a href="" target="_blank">MIT</a> - <b>Copyright © 2015-2020 HopeBilling Developers</b>
