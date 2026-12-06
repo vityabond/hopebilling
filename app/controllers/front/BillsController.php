@@ -155,6 +155,9 @@ class BillsController extends FrontController
 
         if (isset($filter) && $filter) {
             foreach ($filter as $field => $option) {
+                if (!is_string($field) || !preg_match('/^[A-Za-z0-9_]+(\.[A-Za-z0-9_]+)?$/', $field)) {
+                    continue;
+                }
 
                 $value = $option['value'];
                 $type  = isset($option['type']) ? $option['type'] : 'like';
